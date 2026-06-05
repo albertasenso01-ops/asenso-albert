@@ -1,0 +1,66 @@
+/* 1. Center the card perfectly on the screen background */
+body {
+    background-color: #f0f4f8; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333333;
+    display: flex;
+    justify-content: center;   /* Centers horizontally */
+    align-items: center;       /* Centers vertically */
+    min-height: 100vh;         /* Forces the background to take the full screen height */
+    margin: 0;
+    padding: 20px;
+}
+
+/* 2. Style the white profile box container */
+.profile-card {
+    background-color: #ffffff;  /* White card background */
+    padding: 40px;
+    border-radius: 16px;        /* Smooth, modern rounded card corners */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Soft, professional drop shadow */
+    text-align: center;         /* Centers all text inside the card */
+    max-width: 400px;           /* Prevents the card from getting too wide */
+    width: 100%;
+}
+
+/* 3. Style the heading inside the card */
+h1 {
+    color: #2c3e50;
+    font-size: 2.2rem;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* 4. Style the paragraph text */
+p {
+    font-size: 1.1rem;
+    color: #7f8c8d;             /* Professional slate-grey text color */
+    margin-bottom: 25px;
+}
+
+/* 5. Give the image smooth rounded corners */
+img {
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto;             /* Centers the image box horizontally */
+}
+
+/* 6. Style the interactive button */
+.my-btn {
+    display: inline-block;
+    margin-top: 25px;
+    background-color: #3498db;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Button Hover State */
+.my-btn:hover {
+    background-color: #1e3799;
+    transform: translateY(-2px); /* Makes the button subtly lift up when hovered! */
+}

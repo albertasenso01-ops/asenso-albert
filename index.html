@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albert Asenso Agyemang - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="profile-card">
+        <!-- Main Heading Section -->
+        <h1>Albert Asenso Agyemang</h1>
+        <p style="font-weight: bold; color: #34495e; margin-bottom: 10px;">Virtual Assistant, Procurement Professional, Educator & Pastor</p>
+
+        <!-- Scripture Quote Section -->
+        <p style="font-size: 0.95rem; color: #7f8c8d; font-style: italic; margin: 15px auto; max-width: 80%; line-height: 1.4; border-left: 3px solid #2ecc71; padding-left: 10px; text-align: left;">
+            "Whatever you do, work at it with all your heart, as working for the Lord, not for human masters." 
+            <span style="display: block; font-size: 0.85rem; font-weight: bold; margin-top: 5px; color: #34495e;">— Colossians 3:23</span>
+        </p>
+
+        <!-- Profile Image -->
+        <img src="profile.jpg.jpeg" alt="Albert Asenso Agyemang" width="300" style="border-radius: 10px; margin-bottom: 20px;">
+
+        <!-- Connect Button Link -->
+        <a href="https://github.com" target="_blank" style="text-decoration: none;">
+            <button class="my-btn">Connect With Me</button>
+        </a>
+
+        <hr style="border: none; border-top: 1px solid #e0e0e0; margin: 30px 0;">
+
+        <!-- Contact Message Form -->
+        <form class="contact-form">
+            <h3>Send a Message</h3>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message..." rows="4" required></textarea>
+            
+            <button type="submit" style="width: 100%; background-color: #2ecc71; color: white; padding: 10px; border: none; border-radius: 6px; font-size: 1rem; font-weight: bold; cursor: pointer; margin-top: 10px;">Send</button>
+        </form>
+
+    </div> <!-- Closes profile-card container -->
+
+    <!-- JavaScript to handle the form submission smoothly -->
+    <script>
+        document.querySelector('.contact-form').addEventListener('submit', function(event) {
+            event.preventDefault(); // Keeps the page from doing a harsh refresh
+            
+            alert('Thank you! Your message has been sent successfully.');
+            
+            this.reset(); // Clears the text boxes automatically
+        });
+    </script>
+</body>
+</html>
